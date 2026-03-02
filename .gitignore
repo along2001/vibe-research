@@ -1,0 +1,27 @@
+# OpenCode
+opencode.json
+tui.json
+literature/
+metadata/
+papers/
+
+# Literature outputs (keep structure, ignore content)
+# literature/
+
+# Metadata (keep structure, ignore runtime files)
+metadata/*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+~*
